@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terraria Guide Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Terraria Guide Hub</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#guides">Guides</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <input type="text" id="search-bar" placeholder="Search Guides...">
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to the Terraria Guide Hub</h1>
+        <p>Your one-stop resource for everything Terraria!</p>
+    </section>
+
+    <section id="guides">
+        <h2>Popular Guides</h2>
+        <div class="guide-category">
+            <h3>Beginner Tips</h3>
+            <p>Get started with Terraria with these beginner-friendly guides.</p>
+            <a href="#">Explore</a>
+        </div>
+        <div class="guide-category">
+            <h3>Advanced Strategies</h3>
+            <p>Level up your Terraria skills with advanced strategies.</p>
+            <a href="#">Explore</a>
+        </div>
+        <div class="guide-category">
+            <h3>Boss Fights</h3>
+            <p>Learn how to defeat Terraria's toughest bosses.</p>
+            <a href="#">Explore</a>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Terraria Game Gallery</h2>
+        <div class="image-gallery">
+            <img src="https://example.com/image1.jpg" alt="Terraria Scene 1">
+            <img src="https://example.com/image2.jpg" alt="Terraria Scene 2">
+            <img src="https://example.com/image3.jpg" alt="Terraria Scene 3">
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Contact us at terrariaguides@example.com</p>
+        <p>&copy; 2025 Terraria Guide Hub</p>
+    </footer>
+
+    <script>
+        // Search bar functionality
+        document.getElementById("search-bar").addEventListener("input", function() {
+            let query = this.value.toLowerCase();
+            let categories = document.querySelectorAll(".guide-category");
+            categories.forEach(function(category) {
+                let title = category.querySelector("h3").innerText.toLowerCase();
+                if (title.includes(query)) {
+                    category.style.display = "inline-block";
+                } else {
+                    category.style.display = "none";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
